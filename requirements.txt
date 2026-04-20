@@ -1,0 +1,9 @@
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+playwright
+duckduckgo-search
+html2text
+python-dotenv
+beautifulsoup4
